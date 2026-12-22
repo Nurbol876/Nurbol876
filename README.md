@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 Currently i am learning<br>😁 I could make everything<br>😎 Ready for job<br>💻 Could learn everything 
+🌱 Currently i am learning<br>😁 I could make everything<br>💻 Could learn everything 
 
 
 ## 🌐 Socials:
